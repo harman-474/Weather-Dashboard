@@ -1,0 +1,59 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial,sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f4f7fb;
+}
+
+.container{
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    text-align: center;
+    width: 350px;
+    background-color: white;
+}
+
+#cityInput{
+    width: 70%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+#searchBtn{
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #4f46e5;
+    color: white;
+}
+
+#searchBtn:hover{
+    opacity: 0.9;
+}
+
+#temperature{
+    font-size: 3rem;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+#cityName{
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+#condition{
+    color: #666;
+    font-size: 1.1rem;
+}
+
+
